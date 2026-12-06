@@ -2,7 +2,7 @@
 
 Autonomous, non-IDE agentic software engineering platform built on **Antigravity SDK** and strict **BYOK (Bring Your Own Key)**.
 
-> **Roadmap & Progress:** Tracked across all repositories in [codename-orbit Projects](https://github.com/orgs/codename-orbit/projects/4).
+> **Roadmap & Progress:** Tracked across all repositories in [codename-orbit Projects](https://github.com/orgs/codename-orbit/projects).
 
 ## Core Principles
 - **Agent-First App, Not an IDE:** A standalone command center to run and supervise parallel agents synchronously and asynchronously — decoupled from any single IDE or repository, designed to dual-wield alongside your editor of choice.
